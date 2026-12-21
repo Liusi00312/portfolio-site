@@ -18,17 +18,18 @@ window.PROJECTS = [
   {
     id: "02",
     title: "基于帧间差分编码的车路协同语义通信",
-    meta: "2026 / 科研项目",
+    meta: "2026 / 课程项目",
     roles: ["ai"],
-    fit: "AI 算法 / 边缘计算 / 多媒体通信",
-    tech: "Python · YOLOv8n · UDP · Jetson Xavier NX · BDD100K · PyQt5",
+    fit: "AI 算法 / 多媒体通信",
+    tech: "Python · YOLOv8n · BDD100K · PyQt5 · PC 仿真",
     points: [
-      "针对车路协同视频带宽占用大、延迟高、丢包后检测失效的问题，采用物体级语义传输，仅传输检测目标与变化信息。",
-      "使用 YOLOv8n 进行目标检测，按帧间差分做增量编码；在 Jetson Xavier NX 上搭建仿真平台，基于 UDP 传输并设计帧间恢复策略处理丢包。",
-      "基于 BDD100K 与 H.264、JPEG 进行对比，评估带宽、延迟与检测效果；使用 PyQt5 实现可视化界面，支持参数调节、实时数据展示与 CSV 导出。"
+      "针对车路协同视频带宽占用较大的问题，采用物体级语义传输，仅传输检测目标与变化信息。",
+      "使用 YOLOv8n 进行目标检测，按帧间差分做增量编码；在 PC 上使用 PyQt5 做仿真展示。",
+      "基于 BDD100K 与 H.264、JPEG 对比带宽和延迟；PyQt5 界面支持参数调节、结果查看与 CSV 导出。"
     ],
-    source: "本地项目文件夹，暂时没有公网地址",
-    result: "完成仿真链路与可视化界面验证，整理可复现代码与数据。"
+    source: "D:/qq存储/多媒体课程/刘思彤20233801/多媒体py",
+    repo: "https://github.com/Liusi00312/portfolio-projects/tree/main/car-road-semantic",
+    result: "完成 PC 仿真与 PyQt5 界面验证，整理可复现代码与数据。"
   },
   {
     id: "03",
