@@ -24,12 +24,12 @@ window.PROJECTS = [
     tech: "Python · YOLOv8n · BDD100K · PyQt5 · PC 仿真",
     points: [
       "针对车路协同视频带宽占用较大的问题，采用物体级语义传输，仅传输检测目标与变化信息。",
-      "使用 YOLOv8n 进行目标检测，按帧间差分做增量编码；在 PC 上使用 PyQt5 做仿真展示。",
+      "使用 YOLOv8n 进行目标检测，按帧间差分做增量编码；在 PC 上搭仿真平台，设计帧间恢复策略处理丢包，用 PyQt5 做仿真展示。",
       "基于 BDD100K 与 H.264、JPEG 对比带宽和延迟；PyQt5 界面支持参数调节、结果查看与 CSV 导出。"
     ],
     source: "D:/qq存储/多媒体课程/刘思彤20233801/多媒体py",
     repo: "https://github.com/Liusi00312/portfolio-projects/tree/main/car-road-semantic",
-    result: "完成 PC 仿真与 PyQt5 界面验证，整理可复现代码与数据。"
+    result: "完成仿真链路与可视化界面验证，整理可复现代码与数据。"
   },
   {
     id: "03",
