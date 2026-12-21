@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>刘思彤 · 作品集</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">PORTFOLIO 2026</p>
+        <h1>刘思彤</h1>
+        <p class="roles">AI 算法 / 前端 / 后端 / 全栈</p>
+        <p class="hero-contact">电话 13316724446 · 邮箱 liusitong00312@163.com · 湖南长沙</p>
+        <p class="edu">中南林业科技大学 · 通信工程 · 专业排名 1/81</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="assets/portfolio.pdf" target="_blank">下载 PDF 作品集</a>
+          <a class="btn ghost" href="#projects">看项目</a>
+        </div>
+      </div>
+      <img class="portrait" src="assets/photo.jpg" alt="刘思彤">
+    </div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p>这份作品集收了 7 个项目，分成 AI 算法、Web/全栈、小程序三块。不同岗位用同一份文件，按下面的顺序看就行；每个项目都写了技术栈、我做的事情和结果。</p>
+      <p class="muted">内容来自代码、实验记录和项目报告。没有做过的指标，我没有写进去。</p>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>按岗位看</h2>
+        <p id="roleNote"></p>
+      </div>
+      <div class="tabs" id="roleTabs">
+        <button data-role="all" class="active">全部</button>
+        <button data-role="ai">AI 算法</button>
+        <button data-role="front">前端</button>
+        <button data-role="backend">后端</button>
+        <button data-role="full">全栈</button>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-head">
+        <h2>项目</h2>
+        <p id="projectCount"></p>
+      </div>
+      <div id="projectGrid" class="project-grid"></div>
+    </section>
+
+    <section class="section skills">
+      <div class="section-head">
+        <h2>技能</h2>
+      </div>
+      <div class="skill-grid">
+        <div class="skill-card">
+          <h3>AI / 视觉</h3>
+          <p>Python、PyTorch、Ultralytics、YOLOv11、YOLOv8n、OpenCV、UNet、Focal Loss、距离变换、分水岭；Dice、IoU、AJI。</p>
+        </div>
+        <div class="skill-card">
+          <h3>Web / 后端</h3>
+          <p>Vue 3、ECharts、React、Ant Design、HTML/CSS/JavaScript；Flask、Flask-SQLAlchemy、SQLite、Node.js、WebSocket、CORS、REST API、文件上传、分页。</p>
+        </div>
+        <div class="skill-card">
+          <h3>小程序 / 云</h3>
+          <p>微信小程序原生开发（WXML/WXSS/JS）、wx.request、wx.connectSocket、Canvas 2D；微信云开发（云函数、云数据库）。</p>
+        </div>
+        <div class="skill-card">
+          <h3>工具 / 设备</h3>
+          <p>Linux、Jetson Xavier NX、PyQt5、FFmpeg、Postman、VS Code；C、Matlab、LaTeX；CET-4。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact">
+      <h2>联系我</h2>
+      <p>13316724446 · liusitong00312@163.com · 湖南长沙</p>
+      <p class="muted">项目代码和演示可在面试时现场打开；如果需要，我也可以直接讲实现细节。</p>
+    </section>
+  </main>
+
+  <footer>刘思彤 · 作品集</footer>
+  <script src="projects-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
