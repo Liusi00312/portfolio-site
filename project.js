@@ -28,9 +28,26 @@ if (!project) {
     <div class="detail-source">
       <strong>原项目位置：</strong><code>${project.source || "暂无"}</code><br>
       <strong>公网地址：</strong><a href="https://liusi00312.github.io/portfolio-site/" target="_blank" rel="noopener">作品集公网入口</a>；单项目暂无独立仓库或在线演示。
+      <div class="path-actions">
+        <button class="btn outline copy-path" type="button" data-path="${project.source || ""}">复制原项目路径</button>
+        <span class="copy-hint">原项目是你电脑上的文件夹，公网页面不能直接打开；复制路径后在文件资源管理器地址栏粘贴并回车即可。</span>
+      </div>
     </div>
     <div class="detail-actions">
       <a class="btn primary" href="index.html">返回作品集</a>
     </div>
   `;
+
+  const copyBtn = detail.querySelector(".copy-path");
+  if (copyBtn) {
+    copyBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(copyBtn.dataset.path);
+        copyBtn.textContent = "已复制路径";
+        setTimeout(() => { copyBtn.textContent = "复制原项目路径"; }, 2000);
+      } catch (err) {
+        copyBtn.textContent = "复制失败，请手动选择路径";
+      }
+    });
+  }
 }
