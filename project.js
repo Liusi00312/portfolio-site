@@ -27,7 +27,7 @@ if (!project) {
     <div class="result"><strong>结果：</strong>${project.result}</div>
     <div class="detail-source">
       <strong>原项目位置：</strong><code>${project.source || "暂无"}</code><br>
-      <strong>公网地址：</strong>当前用临时隧道发布，入口见作品集首页；隧道重启后会更换地址。
+      <strong>公网地址：</strong><a href="https://liusi00312.github.io/portfolio-site/" target="_blank" rel="noopener">作品集公网入口</a>；单项目暂无独立仓库或在线演示。
     </div>
     <div class="detail-actions">
       <a class="btn primary" href="index.html">返回作品集</a>
