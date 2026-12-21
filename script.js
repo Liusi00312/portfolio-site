@@ -1,11 +1,11 @@
 const projects = window.PROJECTS;
 
 const notes = {
-  all: "点卡片或“查看详情”都能进入详情页；原项目路径在详情页里可以复制。",
-  ai: "先看 01–03：检测模型、边缘语义通信、细胞核分割；04–07 是 Web 与小程序。",
-  front: "先看 04–07：Vue/React 页面、上传/分页/图表和小程序交互。",
-  backend: "先看 04–05、07：Node 代理、Flask + SQLite 表结构、云函数和角色。",
-  full: "先看 04–07：从页面到接口到数据，一条链路怎么串起来。"
+  all: "可按岗位筛选项目；点击卡片或“查看详情”进入项目详情页。",
+  ai: "优先项目 01–03：检测模型、边缘语义通信、细胞核分割；04–07 为 Web 与小程序项目。",
+  front: "优先项目 04–07：Vue/React 页面、上传、分页、图表与小程序交互。",
+  backend: "优先项目 04–05、07：Node 代理、Flask 与 SQLite 表结构、云函数与角色。",
+  full: "优先项目 04–07：前端、接口与数据层的联调流程。"
 };
 
 const grid = document.getElementById("projectGrid");
