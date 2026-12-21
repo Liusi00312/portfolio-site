@@ -32,28 +32,11 @@ if (!project) {
     ${image}
     <div class="result"><strong>结果：</strong>${project.result}</div>
     <div class="detail-source">
-      <strong>项目目录：</strong><code>${project.source || "暂无"}</code><br>
       <strong>公开入口：</strong><a href="https://liusi00312.github.io/portfolio-site/" target="_blank" rel="noopener">作品集主页</a>；${project.repo ? "项目源码见下方 GitHub 仓库。" : "当前未提供独立代码仓库或在线演示。"}
-      <div class="path-actions">
-        <button class="btn outline copy-path" type="button" data-path="${project.source || ""}">复制路径</button>
-      </div>
       ${repoBlock}
     </div>
     <div class="detail-actions">
       <a class="btn primary" href="index.html">返回作品集</a>
     </div>
   `;
-
-  const copyBtn = detail.querySelector(".copy-path");
-  if (copyBtn) {
-    copyBtn.addEventListener("click", async () => {
-      try {
-        await navigator.clipboard.writeText(copyBtn.dataset.path);
-        copyBtn.textContent = "已复制路径";
-        setTimeout(() => { copyBtn.textContent = "复制路径"; }, 2000);
-      } catch (err) {
-        copyBtn.textContent = "复制失败，请手动选择路径";
-      }
-    });
-  }
 }
