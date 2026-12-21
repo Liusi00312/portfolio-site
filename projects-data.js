@@ -18,9 +18,9 @@ window.PROJECTS = [
   {
     id: "02",
     title: "基于帧间差分编码的车路协同语义通信",
-    meta: "2026 / 课程项目",
+    meta: "2026 / 科研项目",
     roles: ["ai"],
-    fit: "AI 算法 / 多媒体通信",
+    fit: "AI 算法 / 边缘计算 / 多媒体通信",
     tech: "Python · YOLOv8n · BDD100K · PyQt5 · PC 仿真",
     points: [
       "针对车路协同视频带宽占用较大的问题，采用物体级语义传输，仅传输检测目标与变化信息。",
