@@ -44,6 +44,7 @@ window.PROJECTS = [
       "先用标准 UNet 做二值语义分割，损失是 BCE+Dice；试了旋转、翻转、颜色扰动，发现精度没涨，但训练集和验证集的差距从 0.0146 降到 0.0037，过拟合轻了。",
       "把 BCE 换成 Focal Loss 后，Dice 从 0.7512 到 0.7528；再用距离变换和分水岭分离黏连细胞核，AJI 从 0.2703 提到 0.4389，涨了 62%。"
     ],
+    repo: "https://github.com/Liusi00312/portfolio-projects/tree/main/nuclei-segmentation",
     source: "D:/nuclei_seg",
     result: "基础 UNet 验证集 Dice 0.7512、IoU 0.6899；最终把二值分割、损失函数和实例分离都做了消融/对比，报告和可视化在本地。"
   },
@@ -59,6 +60,7 @@ window.PROJECTS = [
       "Web 用 Vue 3 + ECharts，5 秒轮询 OneNET 设备属性，温度、烟雾、水位超过阈值就标红；小程序用 wx.request 拉数据，wx.connectSocket 接 WebSocket 视频帧和检测结果，登录状态和检测记录存在本地。",
       "后端分两块：Node.js 用 http/https 模块做 OneNET 接口代理，处理 Authorization、OPTIONS 和 CORS，顺便托管前端静态文件；Flask 提供监控启动、停止、状态查询三个接口，用 asyncio 和 websockets 在 8765 端口推帧，FFmpeg 拉 HTTP-FLV，按 640×360 读帧，约 25fps。"
     ],
+    repo: "https://github.com/Liusi00312/portfolio-projects/tree/main/iot-monitor",
     source: "D:/D前端/test5/test5 - 7",
     result: "设备数据、远程控制、历史记录和视频监控都串起来了，Web 和小程序共用一套后端。"
   },
@@ -74,6 +76,7 @@ window.PROJECTS = [
       "上传走后端 /predict，FormData 带文件和 userId；后端用 Flask + Flask-SQLAlchemy，用户表和检测记录表分开，UUID 做主要键，记录原图、结果图、缺陷位置、数量、置信度和时间。",
       "历史接口 /records 按 userId 和 type 过滤，支持 page/pageSize 分页，按时间倒序；前端用 Table 展示，能分页、预览图片。"
     ],
+    repo: "https://github.com/Liusi00312/portfolio-projects/tree/main/vehicle-defect-web",
     source: "D:/文档/服创（web 界面代码）",
     result: "从登录到上传到结果到历史，前后端完整走通；接口返回统一 JSON，异常会记堆栈并返回 500。"
   },
@@ -89,6 +92,7 @@ window.PROJECTS = [
       "用云函数 login 拿 openid，按 _openid 查 users 集合自动登录；users 和 families 两个集合存用户和家庭数据，saveFamilyData 更新后重新拉取。",
       "首页算工资分配、还款比例和转入存款；欠款页算预期欠款、实际欠款、额外还款和流水；存款页算月初结转、本月转入、支出和月末结余；admin、dad、mom 三个角色看到的操作不一样。"
     ],
+    repo: "https://github.com/Liusi00312/portfolio-projects/tree/main/family-account",
     source: "D:/family-account",
     result: "云函数、云数据库、角色和家庭数据都跑通，页面里能直接记一笔。"
   },
@@ -104,6 +108,7 @@ window.PROJECTS = [
       "实时页 5 秒调一次 OneNET 设备属性，用 Canvas 2D 画温湿度、姿态曲线；超过 5 分钟没上报就显示离线。",
       "远程页通过 OneNET setProperty 发前进、后退、左转、右转，操作日志最多留 15 条；历史页按日期和传感器类型筛选，算最大值、最小值和平均值。"
     ],
+    repo: "https://github.com/Liusi00312/portfolio-projects/tree/main/smart-trash",
     source: "D:/D前端/test5/test5 - 2 功能完整",
     result: "设备数据、远程控制和历史记录都能用，用真实 OneNET 接口驱动，不是纯前端假数据。"
   }
